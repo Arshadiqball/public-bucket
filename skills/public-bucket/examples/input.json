@@ -1,0 +1,5 @@
+{
+  "spec": "storage invoices bucket",
+  "anchor": "invoices bucket",
+  "draft": "The invoices bucket stays private."
+}
